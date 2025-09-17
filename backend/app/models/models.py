@@ -1,4 +1,3 @@
-
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from sqlalchemy import String, Integer, ForeignKey, Text, Boolean, DateTime, JSON, UniqueConstraint
 from ..db.session import Base
