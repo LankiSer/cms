@@ -1,0 +1,1 @@
+export { default } from "file:///C:/nuxt-fastapi-cms/frontend/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"

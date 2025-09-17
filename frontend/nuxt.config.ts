@@ -1,0 +1,13 @@
+
+export default defineNuxtConfig({
+  compatibilityDate: '2024-11-01',
+  devtools: { enabled: true },
+  modules: ['@pinia/nuxt'],
+  runtimeConfig: {
+    public: {
+      apiBase: process.env.NUXT_PUBLIC_API_BASE || 'http://localhost:8000/api/v1',
+      site: process.env.NUXT_PUBLIC_SITE || 'default',
+      region: process.env.NUXT_PUBLIC_REGION || 'RU'
+    }
+  }
+})
